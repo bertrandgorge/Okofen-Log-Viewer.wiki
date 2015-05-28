@@ -1,6 +1,7 @@
 Welcome to the Okofen-Log-Viewer wiki!
 
-
+# The idea of the worm drive counter to know the pellet consumption came from that person:
+* http://granuleconso.free.fr/?/02-La-consommation/Le-compteur
 
 # Other projects:
 
